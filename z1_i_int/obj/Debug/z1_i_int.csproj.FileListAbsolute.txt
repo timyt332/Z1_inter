@@ -1,0 +1,11 @@
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\bin\Debug\z1_i_int.exe.config
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\bin\Debug\z1_i_int.exe
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\bin\Debug\z1_i_int.pdb
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.csproj.AssemblyReference.cache
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.Form1.resources
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.Properties.Resources.resources
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.csproj.GenerateResource.cache
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.csproj.CoreCompileInputs.cache
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.exe
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.pdb
+C:\Users\Тимур\Desktop\коледж\ізвп\сам\ср задачі\z1_i_int\obj\Debug\z1_i_int.exe.config
